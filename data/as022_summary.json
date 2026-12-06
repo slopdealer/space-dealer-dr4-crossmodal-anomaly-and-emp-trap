@@ -1,0 +1,260 @@
+{
+  "study_id": "AS-022",
+  "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "wall_sec": 1084.8,
+  "n_models_trained": 75,
+  "n_total": 98000,
+  "n_clean_post_veto": 64303,
+  "n_vetoed_blends_artifacts": 33695,
+  "n_clean_5modal_obs": 13836,
+  "n_clean_ge2_tripped_3p5": 227,
+  "n_clean_ge3_tripped_3p5": 12,
+  "n_weird_islands_total": 5,
+  "n_weird_islands_allsky_coherent": 5,
+  "calibration": {
+    "M1_SED_IR": {
+      "med": 0.6527397632598877,
+      "scale_q84": 0.3589826822280884,
+      "n_ref": 27342,
+      "frac_ge_3p5_ref": 0.02450442542608441,
+      "frac_ge_5p0_ref": 0.015031819179284617
+    },
+    "M2_SPEC_CHEM": {
+      "med": 0.8263874053955078,
+      "scale_q84": 0.4135695695877075,
+      "n_ref": 26680,
+      "frac_ge_3p5_ref": 0.015292353823088457,
+      "frac_ge_5p0_ref": 0.005809595202398801
+    },
+    "M3_VARI_66M": {
+      "med": 0.8638480305671692,
+      "scale_q84": 0.45845359563827515,
+      "n_ref": 8381,
+      "frac_ge_3p5_ref": 0.012647655411048802,
+      "frac_ge_5p0_ref": 0.003818160124090204
+    },
+    "M4_KINEMATICS": {
+      "med": 0.8483419418334961,
+      "scale_q84": 0.45468783378601074,
+      "n_ref": 27835,
+      "frac_ge_3p5_ref": 0.004382971079576073,
+      "frac_ge_5p0_ref": 0.001472965690677205
+    },
+    "M5_DYN_WOBBLE": {
+      "med": 0.6350582242012024,
+      "scale_q84": 0.4835953116416931,
+      "n_ref": 27475,
+      "frac_ge_3p5_ref": 0.03650591446769791,
+      "frac_ge_5p0_ref": 0.025332120109190174
+    }
+  },
+  "stress_test": [
+    {
+      "archetype": "GLITCH_1_IR_ONLY",
+      "n_injected": 500,
+      "median_channels_tripped_3p5": 1.0,
+      "capture_rate_Nge3_pct": 7.0,
+      "auroc_min_top3": 0.9045,
+      "auroc_monster_score": 0.9785,
+      "recall_at_1pct_fpr_min_top3_pct": 38.0,
+      "recall_at_1pct_fpr_monster_pct": 89.6
+    },
+    {
+      "archetype": "GLITCH_2_ASTROM_ONLY",
+      "n_injected": 500,
+      "median_channels_tripped_3p5": 1.0,
+      "capture_rate_Nge3_pct": 0.0,
+      "auroc_min_top3": 0.6839,
+      "auroc_monster_score": 0.8178,
+      "recall_at_1pct_fpr_min_top3_pct": 5.6,
+      "recall_at_1pct_fpr_monster_pct": 26.8
+    },
+    {
+      "archetype": "EXOTIC_TZO_RUNAWAY",
+      "n_injected": 500,
+      "median_channels_tripped_3p5": 1.0,
+      "capture_rate_Nge3_pct": 5.2,
+      "auroc_min_top3": 0.9442,
+      "auroc_monster_score": 0.9858,
+      "recall_at_1pct_fpr_min_top3_pct": 48.6,
+      "recall_at_1pct_fpr_monster_pct": 78.8
+    },
+    {
+      "archetype": "EXOTIC_PLANET_COLLISION",
+      "n_injected": 500,
+      "median_channels_tripped_3p5": 1.0,
+      "capture_rate_Nge3_pct": 8.6,
+      "auroc_min_top3": 0.9382,
+      "auroc_monster_score": 0.9862,
+      "recall_at_1pct_fpr_min_top3_pct": 46.2,
+      "recall_at_1pct_fpr_monster_pct": 76.6
+    },
+    {
+      "archetype": "EXOTIC_DARK_COMPACT_BINARY",
+      "n_injected": 500,
+      "median_channels_tripped_3p5": 2.0,
+      "capture_rate_Nge3_pct": 5.2,
+      "auroc_min_top3": 0.9308,
+      "auroc_monster_score": 0.9807,
+      "recall_at_1pct_fpr_min_top3_pct": 39.6,
+      "recall_at_1pct_fpr_monster_pct": 33.8
+    },
+    {
+      "archetype": "EXOTIC_MERGER_IMPOSSIBLE_AGE",
+      "n_injected": 500,
+      "median_channels_tripped_3p5": 3.0,
+      "capture_rate_Nge3_pct": 82.0,
+      "auroc_min_top3": 0.9986,
+      "auroc_monster_score": 0.9958,
+      "recall_at_1pct_fpr_min_top3_pct": 97.6,
+      "recall_at_1pct_fpr_monster_pct": 86.2
+    },
+    {
+      "archetype": "UNTHEORIZED_RANDOM_3MOD",
+      "n_injected": 500,
+      "median_channels_tripped_3p5": 3.0,
+      "capture_rate_Nge3_pct": 84.6,
+      "auroc_min_top3": 0.9963,
+      "auroc_monster_score": 0.9977,
+      "recall_at_1pct_fpr_min_top3_pct": 96.2,
+      "recall_at_1pct_fpr_monster_pct": 92.4
+    }
+  ],
+  "ap_rvs_emp_trap": {
+    "n_clean_ap_rvs": 33362,
+    "norm_ref_n": 28211,
+    "norm_ref_dteff_crash_pct": 6.08,
+    "norm_ref_vrv_ge20_pct": 23.34,
+    "thresholds": [
+      {
+        "mh_threshold": -2.0,
+        "n_stars": 2083,
+        "n_dteff_le_m1000": 1702,
+        "pct_dteff_le_m1000": 81.71,
+        "or_dteff_crash": 69.02,
+        "fisher_p_dteff": 0.0,
+        "n_vrv_obs": 1686,
+        "n_vrv_ge20": 988,
+        "pct_vrv_ge20": 58.6,
+        "or_vrv_ge20": 4.65,
+        "fisher_p_vrv": 3.503e-175,
+        "pct_any_binary_sig": 53.58,
+        "or_any_binary": 6.3,
+        "pct_cold_disk_vtan_lt60": 86.08
+      },
+      {
+        "mh_threshold": -2.5,
+        "n_stars": 1330,
+        "n_dteff_le_m1000": 1171,
+        "pct_dteff_le_m1000": 88.05,
+        "or_dteff_crash": 113.78,
+        "fisher_p_dteff": 0.0,
+        "n_vrv_obs": 1070,
+        "n_vrv_ge20": 558,
+        "pct_vrv_ge20": 52.15,
+        "or_vrv_ge20": 3.58,
+        "fisher_p_vrv": 7.338e-82,
+        "pct_any_binary_sig": 48.2,
+        "or_any_binary": 5.08,
+        "pct_cold_disk_vtan_lt60": 88.35
+      },
+      {
+        "mh_threshold": -3.0,
+        "n_stars": 794,
+        "n_dteff_le_m1000": 718,
+        "pct_dteff_le_m1000": 90.43,
+        "or_dteff_crash": 145.96,
+        "fisher_p_dteff": 0.0,
+        "n_vrv_obs": 632,
+        "n_vrv_ge20": 308,
+        "pct_vrv_ge20": 48.73,
+        "or_vrv_ge20": 3.12,
+        "fisher_p_vrv": 6.916e-41,
+        "pct_any_binary_sig": 45.09,
+        "or_any_binary": 4.49,
+        "pct_cold_disk_vtan_lt60": 90.68
+      },
+      {
+        "mh_threshold": -3.5,
+        "n_stars": 320,
+        "n_dteff_le_m1000": 292,
+        "pct_dteff_le_m1000": 91.25,
+        "or_dteff_crash": 161.12,
+        "fisher_p_dteff": 5.473e-307,
+        "n_vrv_obs": 256,
+        "n_vrv_ge20": 127,
+        "pct_vrv_ge20": 49.61,
+        "or_vrv_ge20": 3.23,
+        "fisher_p_vrv": 2.673e-19,
+        "pct_any_binary_sig": 45.0,
+        "or_any_binary": 4.47,
+        "pct_cold_disk_vtan_lt60": 90.94
+      }
+    ],
+    "flags_gspspec_audit_794": {
+      "vbroad_flag_gt0": 794,
+      "strict_0_all13": 0,
+      "good_01_all13": 4,
+      "good_01_all13_dteff_crash": 4,
+      "good_first7_01": 12,
+      "good_first7_01_dteff_crash": 10,
+      "true_halo_emp_survivors": 2,
+      "true_halo_emp_ids": [
+        1368738461567018752,
+        2814688645429501184
+      ]
+    }
+  },
+  "headline_discoveries": {
+    "blind_bh_recovery": {
+      "source_id": 2898663433685425024,
+      "name": "Gaia-BH12",
+      "m2_msun": 9.3957,
+      "period_d": 1790.25,
+      "monster_score_v3": 20.93,
+      "island": 1
+    },
+    "new_solar_twin_umwd": {
+      "source_id": 5583084926455785728,
+      "g_mag": 13.08,
+      "mg0": 4.72,
+      "m1_msun": 0.9216,
+      "m2_msun": 1.2684,
+      "period_d": 16.619,
+      "ecc": 0.0039,
+      "inclination_deg": 93.88,
+      "significance": 28.82,
+      "fluxratio": 0.00965,
+      "fluxratio_upper": 0.03141,
+      "fr_twin_ms": 0.256,
+      "jensen_factor_below": 8.15,
+      "d_teff_rvs_xp": -2083.4,
+      "rvs_mh": -2.38,
+      "island": 1,
+      "n_nb_10": 0,
+      "dr3_nss": false
+    },
+    "new_n3_sb1_binary": {
+      "source_id": 408498531413816448,
+      "period_d": 4.534,
+      "vrv_range_kms": 166.0,
+      "d_teff_rvs_xp": -1027.5,
+      "n_nb_10": 0,
+      "island": 0
+    },
+    "caught_gp_visual_pair_trap": {
+      "source_id": 1550495567656818560,
+      "companion_id": 1550495567659498880,
+      "sep_arcsec": 0.27,
+      "spurious_nss_m2": 3.646,
+      "nm_flag": "GP"
+    },
+    "caught_faint_aen_plx_trap": {
+      "source_id": 6575088089676364800,
+      "g_mag": 21.05,
+      "plx_mas": 47.45,
+      "aen_mas": 16.01,
+      "ruwe": 3.2
+    }
+  }
+}

@@ -1,0 +1,6 @@
+island_id,n_stars,sky_dispersion_deg,is_allsky_coherent,median_G,median_MG0,median_bprp0,median_vtan,median_monster_v3,median_min_top3,frac_Nge3,med_Z_M1_to_M5,top_origin
+0,39,92.3,True,13.34,2.65,0.93,33.5,14.25,1.37,0.077,"[0.91, 0.51, 3.67, 0.42, 12.04]",SLICE_B_BRIGHT_G13p5
+2,42,96.3,True,14.69,3.97,0.79,24.8,7.89,1.04,0.048,"[1.24, 1.2, 4.18, 3.64, 1.18]",SLICE_C_VARI_UNSUP
+3,24,75.7,True,14.98,5.26,0.87,46.5,7.19,0.76,0.125,"[4.12, 0.34, 0.65, 4.71, 1.06]",SLICE_C_VARI_UNSUP
+1,20,80.4,True,8.88,1.57,0.71,33.1,9.77,0.69,0.05,"[3.69, 5.06, 0.0, 0.51, 5.31]",SLICE_B_BRIGHT_G13p5
+4,61,89.7,True,14.29,6.48,0.85,36.0,8.08,0.59,0.0,"[4.77, 0.51, 0.73, 0.36, 4.07]",SLICE_B_BRIGHT_G13p5
