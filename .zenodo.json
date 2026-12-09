@@ -1,7 +1,7 @@
 {
   "title": "A cross-modal anomaly search of 98,000 Gaia DR4 stars, and why most apparent ultra-metal-poor RVS stars are flagged binary-star fits (AS-022)",
   "upload_type": "dataset",
-  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-022 (Slop Dealer Research Institute, Perth, WA, Australia). Most astronomical anomaly pipelines either search for one pre-specified theoretical template or train a single-survey autoencoder that drowns in bad pixels, blended neighbors, and pipeline artifacts. Here we take the opposite approach on Gaia Data Release 4: we build a 98,000-star, five-modality multi-survey cube joining 7 live gaiadr4 tables (gaiasource, apxp, aprvs, apchem, apemission, varisummary, variradvelstatistics) with 2MASS, AllWISE, and Legacy Survey DR10, apply explicit blend/artifact and -59 uas parallax zero-point vetoes (64,303 clean non-control stars; 13,836 with all 5 physical modalities observed simultaneously), and train 75 out-of-fold Heteroscedastic Residual-MLP neural networks (5 modalities x 5 folds x 3 seeds) to predict each physical instrument strictly from the other four. Every star receives an empirically calibrated five-channel cross-modal surprisal vector (ZM1, ZM2, ZM3, ZM4, ZM5). Four verified discoveries follow. 1. Formal proof of untheorized-object detection (3,500 held-out synthetic probes): Injecting 7 distinct test archetypes (N = 500 held-out clean 5-modal stars each) into Fold-0 ensembles that never saw them proves that pure astrometry glitches produce 0.00% N >= 3 false alarms (while extreme 25-sigma single-survey IR glitches trigger a transparent 7.0% cross-input spillover). By contrast, completely arbitrary, unnamed, never-theorized 3-modality contradictions. Full interactive paper and figures: https://slopdealer.com/research/papers/as-022/",
+  "description": "We trained neural networks to predict each of five kinds of Gaia DR4 and survey data for 98,000 stars from the other four, and ranked stars by how strongly the data disagree. The method recovers synthetic injected contradictions well, but none of ten real exotic test objects passed its strictest threshold, so its sensitivity to real objects is untested. The known black hole Gaia BH12 and the dark-companion candidate DR4 5583084926455785728 score highly, but both entered the sample from Gaia orbit tables, so neither was found blindly. Of 794 stars that Gaia's RVS pipeline places at [M/H] <= -3.0, 718 (90.4%) show a large temperature disagreement typical of smeared binary spectra; all 794 already carry Gaia's spectral quality flag, so this quantifies a documented failure, and two metal-poor candidates remain for optical spectroscopy. Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.1. Full paper: https://slopdealer.com/research/papers/as-022/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -23,5 +23,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
