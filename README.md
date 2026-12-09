@@ -8,6 +8,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 2 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Summary
 
 We train a `75`-network (`5 modalities x 5 folds x 3 seeds`) out-of-fold Heteroscedastic Residual-MLP ensemble across `98,000` Gaia DR4 stars enriched with 7 live `gaiadr4` tables (`ap_xp`, `ap_rvs`, `ap_chem`, `ap_emission`, `vari_summary`, `vari_rad_vel_statistics`, `tentative_parallax_bias`) plus 2MASS, AllWISE, and Legacy Survey DR10 (`64,303` clean post-veto stars; `13,836` with all 5 physical modalities observed simultaneously), establishing:
@@ -34,6 +36,15 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 | Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
 |---|---|---|---|---|---|
 | `2814688645429501184` | Halo Relic DR4 501184 | LP 462-38 | SIMBAD | high proper-motion star; 5 references | 0.09 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: for **2** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `2814688645429501184` | Halo Relic DR4 501184 | Unchanged: Gold Discovery | Already known as a candidate halo cool subdwarf (Marshall 2007; Zhang et al. 2015) and listed in the Washington Double Star catalogue; the low metallicity is our Gaia RVS reading. A neighbouring Gaia source lies 0.63 arcsec away (0.81 mag fainter), close enough for blended light to affect this object's photometry. |
+| `5583084926455785728` | Solar-Twin 1.27 M_sun WD | Unchanged: Gold Discovery | Selected from the Gaia DR4 nss_masses dark-companion rows; the companion mass is the Gaia catalogue value with an assumed primary mass. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (orbit size significance 28.8 against 38.8 needed; eccentricity error 0.016 against a maximum of -0.022), so it is a lower-confidence orbit. |
 
 ## Acknowledgements
 
