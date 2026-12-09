@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this catalog or verification bundle, please cite AS-022."
-title: "Five-Modality GPU Cross-Modal Surprisal on 98,000 Gaia DR4 Stars: Untheorized-Object Stress Testing, Five All-Sky Weird Islands, Blind Gaia-BH12 and 1.27 M_sun Solar-Twin White-Dwarf Discovery, and the 90.4% ap_rvs Phantom Ultra-Metal-Poor Binary Trap"
+title: "A cross-modal anomaly search of 98,000 Gaia DR4 stars, and why most apparent ultra-metal-poor RVS stars are flagged binary-star fits (AS-022)"
 authors:
   - family-names: "Russell"
     given-names: "Sean"
