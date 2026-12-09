@@ -4,6 +4,8 @@
 **Paper:** https://slopdealer.com/research/papers/as-022/
 **Published:** 2026-12-07
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Summary
 
 We train a `75`-network (`5 modalities x 5 folds x 3 seeds`) out-of-fold Heteroscedastic Residual-MLP ensemble across `98,000` Gaia DR4 stars enriched with 7 live `gaiadr4` tables (`ap_xp`, `ap_rvs`, `ap_chem`, `ap_emission`, `vari_summary`, `vari_rad_vel_statistics`, `tentative_parallax_bias`) plus 2MASS, AllWISE, and Legacy Survey DR10 (`64,303` clean post-veto stars; `13,836` with all 5 physical modalities observed simultaneously), establishing:
@@ -20,3 +22,13 @@ python verify_dr4_weirdzone_v3_bundle.py
 ```
 
 Requires only the Python 3 standard library (`16/16` checks passing).
+
+## Further catalogue entries (9 December 2026)
+
+A wider catalogue check run on 9 December 2026 found existing entries for the objects below that the text of this study does not mention. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `2814688645429501184` | Halo Relic DR4 501184 | LP 462-38 | SIMBAD | high proper-motion star; 5 references | 0.09 |
