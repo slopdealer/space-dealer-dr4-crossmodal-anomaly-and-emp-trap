@@ -1,7 +1,7 @@
 {
   "title": "A cross-modal anomaly search of 98,000 Gaia DR4 stars, and why most apparent ultra-metal-poor RVS stars are flagged binary-star fits (AS-022)",
   "upload_type": "dataset",
-  "description": "We trained neural networks to predict each of five kinds of Gaia DR4 and survey data for 98,000 stars from the other four, and ranked stars by how strongly the data disagree. The method recovers synthetic injected contradictions well, but none of ten real exotic test objects passed its strictest threshold, so its sensitivity to real objects is untested. The known black hole Gaia BH12 and the dark-companion candidate DR4 5583084926455785728 score highly, but both entered the sample from Gaia orbit tables, so neither was found blindly. Of 794 stars that Gaia's RVS pipeline places at [M/H] <= -3.0, 718 (90.4%) show a large temperature disagreement typical of smeared binary spectra; all 794 already carry Gaia's spectral quality flag, so this quantifies a documented failure, and two metal-poor candidates remain for optical spectroscopy. Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.1. Full paper: https://slopdealer.com/research/papers/as-022/",
+  "description": "We trained neural networks to predict each of five kinds of Gaia DR4 and survey data for 98,000 stars from the other four, and ranked stars by how strongly the data disagree. The method recovers synthetic injected contradictions well, but none of ten real exotic test objects passed its strictest threshold, so its sensitivity to real objects is untested. The known black hole Gaia BH12 and the dark-companion candidate DR4 5583084926455785728 score highly, but both entered the sample from Gaia orbit tables, so neither was found blindly. Of 794 stars that Gaia's RVS pipeline places at [M/H] <= -3.0, 718 (90.4%) show a large temperature disagreement typical of smeared binary spectra; all 794 already carry Gaia's spectral quality flag, so this quantifies a documented failure, and two metal-poor candidates remain for optical spectroscopy. Version 1.1.1 (2026-12-11) corrects informal wording in the README. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-022/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -24,5 +24,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }
